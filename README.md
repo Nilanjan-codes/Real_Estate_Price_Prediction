@@ -138,10 +138,10 @@ Through this project, I gained practical knowledge of:
 
 B.Tech CSE (AI & ML) Student
 
-GitHub: []
+GitHub: [Nilanjan-codes]
 
 ## 🔗 Project Repositor
 
-https://github.com/Nilanjan-codes/Real_Estate_Price_Prediction/edit/main/README.md
+https://github.com/Nilanjan-codes/Real_Estate_Price_Prediction
 
 ⭐ If you find this project interesting, feel free to explore the repository!
