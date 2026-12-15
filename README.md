@@ -138,7 +138,7 @@ Through this project, I gained practical knowledge of:
 
 B.Tech CSE (AI & ML) Student
 
-GitHub: [Nilanjan-codes]
+GitHub: [https://github.com/Nilanjan-codes]
 
 ## 🔗 Project Repositor
 
